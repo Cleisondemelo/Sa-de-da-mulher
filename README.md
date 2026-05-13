@@ -1,5 +1,10 @@
 App Saúde da Mulher
 
+## Integrantes
+- Cleison de Melo
+- Arthur de Oliveira Mosconi
+- Kelvin Eduardo de Lima
+
 Sobre o Projeto
 O App de Saúde Feminina foi desenvolvido com foco no acompanhamento do ciclo menstrual, bem‑estar e monitoramento de sintomas. 
 O objetivo é fornecer uma experiência simples, intuitiva e moderna para ajudar usuárias a acompanharem informações importantes sobre saúde e rotina.
