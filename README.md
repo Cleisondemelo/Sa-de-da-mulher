@@ -2,7 +2,7 @@ App Saúde da Mulher
 
 ## Integrantes
 - Cleison de Melo
-- Arthur de Oliveira Mosconi
+- Arthur Oliveira Mosconi
 - Kelvin Eduardo de Lima
 
 Sobre o Projeto
